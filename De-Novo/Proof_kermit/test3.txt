@@ -1,0 +1,5 @@
+Coverage: 0.726295 FDR: 0.180059 Masked: 1
+De Novo Sequence: RPLSADSALM+15.995NPASK
+Search Sequence: ERIEAQNRPFDAK
+Modified Sequence: RPISADSAIM(Oxidation)NPASK 
+
