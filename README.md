@@ -19,4 +19,4 @@ Ergebnisse der MSFragger Open-Search und der abhängigen Peptidsuche.
 Die Testdaten, die zur Überprüfung der Implementierung verwendet wurden.
 
 ## DeNovo
-Die Testdaten, die zur Überprüfung der Implementierung verwendet wurden.
+Die Testdaten, die zur Überprüfung der Implementierung verwendet wurden. Zwei zusammengehörige .dta-Dateine beinhalten die Informationen über die Spektren. In der dazugehörigen .txt-Datei ist Informationen über die vorhergesagten Sequenzen, sowie Coverage und FDR-Score zu finden.
