@@ -1,0 +1,24 @@
+Modification	Mass Shift	dataset01_PSMs	dataset01_percent_PSMs
+None	0.0	8422	76.1970
+Carbamylation	43.005814	551	4.9850
+First isotopic peak	1.00235	292	2.6420
+Pyro-glu from Q/Loss of ammonia	-17.026549	273	2.4700
+Deamidation	0.984016	263	2.3790
+tryptophan oxidation to kynurenin	3.994915	175	1.5830
+Isotopic peak error	-1.00235	109	0.9860
+dihydroxy	31.989829	97	0.8780
+Unannotated mass-shift 1.0232	1.0232	73	0.6600
+Unannotated mass-shift 92.9584	92.9584	40	0.3620
+Oxidation or Hydroxylation	15.994915	34	0.3080
+Guanidination/amidino	42.021798	30	0.2710
+formaldehyde adduct	12.0	30	0.2710
+Unannotated mass-shift -116.0584	-116.0584	29	0.2620
+Second isotopic peak	2.0047	29	0.2630
+Unannotated mass-shift -84.0864	-84.0864	21	0.1900
+Propionate labeling reagent light form (N-term & K)/Acrolein addition +56	56.026215	20	0.1810
+Unannotated mass-shift 78.0114	78.0114	20	0.1810
+Iodoacetamide derivative/Addition of Glycine/Addition of G	57.021464	18	0.1630
+Unannotated mass-shift -91.0084	-91.0084	17	0.1540
+di-Methylation/Acetaldehyde +28/Ethylation	28.0313	15	0.1360
+Third isotopic peak	3.0070500000000004	11	0.1000
+Iodoacetic acid derivative	58.005479	10	0.0900
