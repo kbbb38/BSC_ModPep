@@ -1,0 +1,160 @@
+Modification	Mass Shift	PSMs
+Deamidation	0.984016	304
+Leu/Ile->Asn substitution	0.958863	304
+Gln->Glu substitution	0.984016	304
+Asn->Asp substitution	0.984016	304
+15N(1)	0.997035	303
+Lys->Glu substitution	0.94763	300
+15N(2)	1.99407	40
+Thr->Cys substitution	1.96151	40
+Lys->Gln substitution	-0.036386	40
+Glu->Met substitution	1.99789	40
+Val->Thr substitution	1.97927	40
+O18 Labeling	2.00425	39
+Pro->Val substitution	2.01565	39
+Leu/Ile->Asp substitution	1.94288	38
+Gln->Lys substitution	0.036386	38
+Carbamylation	43.0058	32
+Leu/Ile->Arg substitution	43.017	32
+Ala->Asn substitution	43.0058	32
+Carboxyl modification with ethanolamine	43.0422	32
+Acetylation	42.0106	14
+Propyl	42.047	14
+amidino	42.0218	14
+Guanidination	42.0218	14
+Gly->Val substitution	42.047	14
+tri-Methylation	42.047	14
+Ala->Leu/Ile substitution	42.047	14
+Ser->Glu substitution	42.0106	14
+Asn->Arg substitution	42.0582	12
+Loss of ammonia	-17.0265	11
+Asn->Pro substitution	-16.9902	11
+Met->Asn substitution	-16.9976	11
+Pyro-glu from Q	-17.0265	11
+Oxidation or Hydroxylation	15.9949	9
+Asp->Met substitution	16.0135	9
+Phe->Tyr substitution	15.9949	9
+Leu/Ile->Glu substitution	15.9585	9
+thiocarboxylic acid	15.9772	9
+Pro->Leu/Ile substitution	16.0313	9
+Deuterium Methylation of Lysine	16.0282	9
+Ser->Cys substitution	15.9772	9
+Val->Asp substitution	15.9585	9
+Ala->Ser substitution	15.9949	9
+Met->Phe substitution	16.0279	9
+Asp->Asn substitution	-0.984016	8
+Half of a disulfide bridge	-1.00782	8
+Glu->Gln substitution	-0.984016	8
+Amidation	-0.984016	8
+Pyro-Glu from E + Methylation Medium	-0.979006	8
+Lysine oxidation to aminoadipic semialdehyde	-1.03163	7
+Methylphosphonylation	77.9871	7
+Glu->Lys substitution	-0.94763	7
+2,5-dimethypyrrole	78.0469	7
+Asn->Leu/Ile substitution	-0.958863	7
+4,4,5,5-D4 Lysine	4.02511	6
+13C(2) 15N(2)	4.00078	6
+SILAC	4.02219	6
+SILAC or AQUA label	4.0071	6
+Val->Cys substitution	3.94077	6
+tryptophan oxidation to kynurenin	3.99492	6
+Pro->Thr substitution	3.99492	6
+13C4 Methionine label	4.01342	6
+O18 label at both C-terminal oxygens	4.00849	6
+SILAC 15N(4)	3.98814	6
+Diethylation, analogous to Dimethylation	56.0626	4
+dihydroxy	31.9898	4
+Dimethyl-Mono-Medium	31.0472	4
+persulfide	31.9721	4
+Lys->Cys substitution and carbamidomethylation	31.9357	4
+Propionate labeling reagent light form (N-term & K)	56.0262	4
+DiMethyl-CHD2	32.0564	4
+Ala->Cys substitution	31.9721	4
+Asp->Phe substitution	32.0415	4
+Gly->Leu/Ile substitution	56.0626	4
+Acrolein addition +56	56.0262	4
+addition of lophotoxin to tyrosine	416.147	4
+Val->Met substitution	31.9721	4
+Replacement of 2 protons by nickel	55.9197	4
+Pro->Lys substitution	31.0422	4
+Pro->Glu substitution	31.9898	4
+Pro->Gln substitution	31.0058	4
+DST crosslinker cleaved by sodium periodate	55.9898	4
+Met->Tyr substitution	32.0228	4
+Intact BS2-G crosslinker	96.0211	3
+bromination	77.9105	3
+Reduced acrolein addition +96	96.0575	3
+Acetate labeling reagent (N-term & K) (heavy form, +3amu)	45.0294	3
+Oxidation to nitro	44.9851	3
+13C3 label for SILAC	3.01006	3
+Gln->Met substitution	2.98191	3
+o-toluene	106.042	3
+reaction with methyl vinyl sulfone	106.009	3
+Phosphorylation	79.9663	3
+glycosylated asparagine 18O labeling	2.98826	3
+Gly->His substitution	80.0374	3
+Gly->Tyr substitution	106.042	3
+methylglyoxal-derived argpyrimidine	80.0262	3
+Deamidation in presence of O18	2.98826	3
+Trideuteration	3.01883	3
+15N(3)	2.99111	3
+Lys->Met substitution	2.94552	3
+Carboxylation	43.9898	2
+Ethanolation	44.0262	2
+Dehydration	-18.0106	2
+Ser->Met substitution	44.0085	2
+Tryptophan oxidation to hydroxy-bis-tryptophandione	43.9534	2
+oxoalanine	-17.9928	2
+Asp->Pro substitution	-17.9742	2
+Loss of ammonia (15N)	-18.0236	2
+heavy acetylation	44.0173	2
+Cys->Phe substitution	44.0592	2
+Pyro-glu from E	-18.0106	2
+S-Ethylcystine from Serine	44.0085	2
+Phe->Glu substitution	-18.0258	2
+Gly->Thr substitution	44.0262	2
+Ala->Asp substitution	43.9898	2
+In Bachi as Formylaspargine (typo?)	4.97893	2
+Met->Leu/Ile substitution	-17.9564	2
+13C4 15N1 label for SILAC	5.01045	2
+13C(5) Silac label	5.01677	2
+Label:2H(4)13C(1)	5.02846	2
+was Biotin-maleimide	449.173	2
+Arg->Trp substitution	29.9782	1
+EAPTA d5	189.189	1
+Iodoacetamide derivative	57.0215	1
+Ala->Lys substitution	57.0578	1
+O-Sulfonation	79.9568	1
+2-amino-3-oxo-butanoic_acid	-2.01565	1
+hydroxymethyl	30.0106	1
+Cys->Thr substitution	-1.96151	1
+Thr->Met substitution	29.9928	1
+Glu->Trp substitution	57.0367	1
+Gly->Ser substitution	30.0106	1
+Val->Gly substitution	-42.047	1
+Glu->Ser substitution	-42.0106	1
+Ornithine from Arginine	-42.0218	1
+Asn->Phe substitution	33.0255	1
+andrographolide with the loss of H2O	332.199	1
+Thr->Val substitution	-1.97927	1
+Triton synthetic polymer terminus	188.157	1
+Met->Glu substitution	-1.99789	1
+Levuglandinyl-lysine pyrrole adduct	316.204	1
+Val->Arg substitution	57.0327	1
+Addition of Glycine	57.0215	1
+carbobenzoxy-L-glutaminyl-glycine	320.101	1
+2,3-dihydro-2,2-dimethyl-7-benzofuranol N-methyl carbamate	57.0215	1
+Levuglandinyl - lysine lactam adduct	332.199	1
+Asp->Leu/Ile substitution	-1.94288	1
+Gly->Asn substitution	57.0215	1
+Lipoyl	188.033	1
+Ala->Gln substitution	57.0215	1
+Val->Pro substitution	-2.01565	1
+formaldehyde induced modifications	30.0106	1
+Leu/Ile->Ala substitution	-42.047	1
+Ala->Thr substitution	30.0106	1
+Thio Ether Formation - BTP Adduct	316.138	1
+quinone	29.9742	1
+Val->Glu substitution	29.9742	1
+oxidized Lysine biotinylated with biotin hydrazide	241.088	1
+Arg->Asn substitution	-42.0582	1
