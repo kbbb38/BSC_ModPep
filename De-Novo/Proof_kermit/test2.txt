@@ -1,0 +1,5 @@
+Coverage: 0.410602 FDR: 0.022066 Masked: 1
+De Novo Sequence: HQGVM+15.995VGM+15.995GQK
+Search Sequence: HQPSYEDVTK
+Modified Sequence: HQGVM(Oxidation)VGM(Oxidation)GQK 
+
