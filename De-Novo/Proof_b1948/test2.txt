@@ -1,0 +1,5 @@
+Coverage: 0.459304 FDR: 0.198013 Masked: 1
+De Novo Sequence: VTAAAM+15.995AGNK
+Search Sequence: SINNYNPK
+Modified Sequence: VTAAAM(Oxidation)AGNK 
+
