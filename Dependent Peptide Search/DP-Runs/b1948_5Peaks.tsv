@@ -1,0 +1,1299 @@
+Modification	Mass Shift	PSMs
+15N(1)	0.997035	10732
+Deamidation	0.984016	10709
+Asn->Asp substitution	0.984016	10709
+Gln->Glu substitution	0.984016	10709
+Leu/Ile->Asn substitution	0.958863	10588
+Lys->Glu substitution	0.94763	10375
+Glu->Met substitution	1.99789	9783
+15N(2)	1.99407	9776
+O18 Labeling	2.00425	9766
+Val->Thr substitution	1.97927	9749
+Pro->Val substitution	2.01565	9723
+Thr->Cys substitution	1.96151	9617
+Half of a disulfide bridge	-1.00782	9571
+Amidation	-0.984016	9505
+Glu->Gln substitution	-0.984016	9504
+Pyro-Glu from E + Methylation Medium	-0.979006	9446
+Lysine oxidation to aminoadipic semialdehyde	-1.03163	9441
+Met->Glu substitution	-1.99789	9344
+Lys->Arg substitution	28.0061	9330
+Val->Pro substitution	-2.01565	9322
+2-amino-3-oxo-butanoic_acid	-2.01565	9322
+Thr->Glu substitution	27.9949	9318
+Formylation	27.9949	9318
+Ser->Asp substitution	27.9949	9318
+Leu/Ile->Asp substitution	1.94288	9266
+Thr->Val substitution	-1.97927	9260
+Acetaldehyde +28	28.0313	9242
+Ethylation	28.0313	9242
+Cys->Met substitution	28.0313	9242
+di-Methylation	28.0313	9242
+Ala->Val substitution	28.0313	9242
+Asp->Met substitution	16.0135	9235
+Oxidation or Hydroxylation	15.9949	9233
+Ala->Ser substitution	15.9949	9233
+Phe->Tyr substitution	15.9949	9233
+Met->Asp substitution	-16.0135	9218
+Phe->Met substitution	-16.0279	9184
+Asn->Leu/Ile substitution	-0.958863	9177
+reduction	-15.9949	9172
+Tyr->Phe substitution	-15.9949	9172
+Ser->Ala substitution	-15.9949	9172
+Leu/Ile->Pro substitution	-16.0313	9155
+Met->Phe substitution	16.0279	9149
+Deuterium Methylation of Lysine	16.0282	9148
+Gln->Arg substitution	28.0425	9148
+thiocarboxylic acid	15.9772	9138
+Ser->Cys substitution	15.9772	9138
+Pro->Leu/Ile substitution	16.0313	9120
+2H(3) 13C(1) monomethylated Arg13C(6) 15N(4)	28.0461	9100
+Methylation	14.0157	9056
+Ser->Thr substitution	14.0157	9056
+Val->Leu/Ile substitution	14.0157	9056
+Asp->Glu substitution	14.0157	9056
+Asn->Gln substitution	14.0157	9056
+Gly->Ala substitution	14.0157	9056
+formaldehyde adduct	12	9051
+His->Tyr substitution	26.0044	9043
+Thr->Ser substitution	-14.0157	9039
+Leu/Ile->Val substitution	-14.0157	9039
+Gln->Asn substitution	-14.0157	9039
+Glu->Asp substitution	-14.0157	9039
+Ala->Gly substitution	-14.0157	9039
+Arg->Lys substitution	-28.0061	9037
+Acetaldehyde +26	26.0157	9027
+Ala->Pro substitution	26.0157	9027
+Cys->Ser substitution	-15.9772	9019
+Ornithine from Arginine	-42.0218	9012
+Cys->Thr substitution	-1.96151	9004
+Val->Ala substitution	-28.0313	8999
+Met->Cys substitution	-28.0313	8999
+Pyrrolidone from Proline	-27.9949	8995
+Glu->Thr substitution	-27.9949	8995
+Asp->Ser substitution	-27.9949	8995
+Glu->Ser substitution	-42.0106	8988
+aldehyde and ketone modifications	13.9793	8987
+Tryptophan oxidation to oxolactone	13.9793	8987
+proline oxidation to pyroglutamic acid	13.9793	8987
+Thr->Asp substitution	13.9793	8986
+13C3 label for SILAC	3.01006	8986
+13C(6) 15N(4) Silac label	10.0083	8984
+Pro->Ala substitution	-26.0157	8982
+Cys->Asp substitution	12.0178	8981
+His->Phe substitution	10.0095	8980
+Pyro-glu from Q	-17.0265	8979
+Loss of ammonia	-17.0265	8979
+15N(3)	2.99111	8977
+Met->Asn substitution	-16.9976	8974
+Tyr->His substitution	-26.0044	8965
+Asn->Met substitution	16.9976	8962
+Deamidation in presence of O18	2.98826	8961
+glycosylated asparagine 18O labeling	2.98826	8961
+Glu->Cys substitution	-26.0334	8961
+Proline oxidation to 5-hydroxy-2-aminovaleric acid	18.0106	8957
+fluorination	17.9906	8949
+Gln->Met substitution	2.98191	8949
+Pro->Asn substitution	16.9902	8948
+Glu->Lys substitution	-0.94763	8946
+Arg->Leu/Ile substitution	-43.017	8944
+Arg->Gln substitution	-28.0425	8941
+Thr->Gly substitution	-44.0262	8937
+Tryptophan oxidation to beta-unsaturated-2,4-bis-tryptophandione	27.9585	8935
+Trideuteration	3.01883	8933
+Asn->Pro substitution	-16.9902	8933
+Ser->Pro substitution	10.0207	8932
+Arg->Val substitution	-57.0327	8931
+Val->Gly substitution	-42.047	8924
+Leu/Ile->Ala substitution	-42.047	8924
+Leu/Ile->Glu substitution	15.9585	8923
+Val->Asp substitution	15.9585	8923
+Gln->Ala substitution	-57.0215	8920
+Asn->Gly substitution	-57.0215	8920
+Trp->Glu substitution	-57.0367	8912
+Asn->Ser substitution	-27.0109	8912
+Gln->Thr substitution	-27.0109	8912
+Cys->Glu substitution	26.0334	8906
+Met->Ser substitution	-44.0085	8905
+13C(9) 15N(1) Silac label	10.0272	8903
+Glu->Phe substitution	18.0258	8900
+Asn->Ala substitution	-43.0058	8898
+Dehydration	-18.0106	8889
+Pyro-glu from E	-18.0106	8889
+Asp->Thr substitution	-13.9793	8887
+replacement of proton with ammonium ion	17.0265	8882
+Trp->Thr substitution	-85.0316	8859
+Ser->Met substitution	44.0085	8859
+S-Ethylcystine from Serine	44.0085	8859
+Phe->Glu substitution	-18.0258	8857
+heavy acetylation	44.0173	8848
+oxoalanine	-17.9928	8845
+formaldehyde induced modifications	30.0106	8843
+hydroxymethyl	30.0106	8843
+Gly->Ser substitution	30.0106	8843
+Ala->Thr substitution	30.0106	8843
+Pro->Asp substitution	17.9742	8840
+Guanidination	42.0218	8837
+amidino	42.0218	8837
+Ethanolation	44.0262	8827
+Gly->Thr substitution	44.0262	8827
+Acetylation	42.0106	8823
+Arg->Ala substitution	-85.064	8823
+Ser->Glu substitution	42.0106	8823
+Thr->Leu/Ile substitution	12.0364	8819
+Ser->Val substitution	12.0364	8819
+deuterated methyl ester	17.0345	8816
+Ser->Asn substitution	27.0109	8815
+Thr->Gln substitution	27.0109	8815
+Asp->Cys substitution	-12.0178	8815
+Leu/Ile->Ser substitution	-26.052	8813
+monomethylation	18.0378	8809
+Leu/Ile->Arg substitution	43.017	8805
+Tyr->Met substitution	-32.0228	8803
+tryptophan oxidation to kynurenin	3.99492	8803
+Pro->Thr substitution	3.99492	8802
+Trp->Gln substitution	-58.0207	8801
+Trp->Ser substitution	-99.0473	8800
+Carbamylation	43.0058	8799
+Ala->Asn substitution	43.0058	8799
+13C(2) 15N(2)	4.00078	8799
+Proline oxidation to pyrrolidinone	-30.0106	8797
+Thr->Ala substitution	-30.0106	8797
+Ser->Gly substitution	-30.0106	8797
+Decarboxylation	-30.0106	8797
+Arg->Asn substitution	-42.0582	8797
+Arginine oxidation to glutamic semialdehyde	-43.0534	8796
+Phe->His substitution	-10.0095	8794
+SILAC 15N(4)	3.98814	8794
+Gln->Gly substitution	-71.0371	8794
+SILAC or AQUA label	4.0071	8791
+Lys->Ala substitution	-57.0578	8787
+Pro->Ser substitution	-10.0207	8783
+Met->Gln substitution	-2.98191	8781
+O18 label at both C-terminal oxygens	4.00849	8781
+Methionine oxidation to aspartic semialdehyde	-32.0085	8779
+Trp->Asp substitution	-71.0524	8775
+Lys->Asn substitution	-14.052	8771
+13C4 Methionine label	4.01342	8769
+Lys->Thr substitution	-27.0473	8761
+Asp->Ala substitution	-43.9898	8759
+Carboxylation	43.9898	8754
+Ala->Asp substitution	43.9898	8754
+Lys->Val substitution	-29.0265	8754
+Thr->Met substitution	29.9928	8751
+lactic acid from N-term Ser	-15.0109	8745
+ISD (z+2)-series	-15.0109	8745
+Lys->Leu/Ile substitution	-15.0109	8745
+Aspartylurea	-10.032	8745
+Leu/Ile->Lys substitution	15.0109	8741
+Tyrosine oxidation to 2-aminotyrosine	15.0109	8741
+ADP-ribosylation followed by conversion to hydroxamic acid via hydroxylamine	15.0109	8741
+Thr->Pro substitution	-3.99492	8740
+Pyro-Glu from E + Methylation	-3.99492	8740
+deamidation followed by esterification with ethanol	29.0153	8739
+Phe->Asp substitution	-32.0415	8735
+Deamidation followed by a methylation	14.9997	8733
+Asn->Glu substitution	14.9997	8733
+Trp->Asn substitution	-72.0364	8726
+Acrolein addition +56	56.0262	8724
+Propionate labeling reagent light form (N-term & K)	56.0262	8724
+Trp->Gly substitution	-129.058	8724
+Glu->Asn substitution	-14.9997	8722
+Phe->Cys substitution	-44.0592	8717
+Alkene fragment of DSSO crosslinker	54.0106	8710
+Methylglyoxal-derived hydroimidazolone	54.0106	8710
+MDA adduct +54	54.0106	8710
+Trp->Ala substitution	-115.042	8708
+Asp->Val substitution	-15.9585	8703
+Glu->Leu/Ile substitution	-15.9585	8702
+Arg->Thr substitution	-55.0534	8702
+Iodoacetamide derivative	57.0215	8701
+Ala->Gln substitution	57.0215	8701
+Addition of Glycine	57.0215	8701
+2,3-dihydro-2,2-dimethyl-7-benzofuranol N-methyl carbamate	57.0215	8701
+Gly->Asn substitution	57.0215	8701
+Carboxyl modification with ethanolamine	43.0422	8700
+nitrosylation	28.9902	8699
+Val->Gln substitution	28.9902	8699
+Asp->Gly substitution	-58.0055	8695
+Enzymatic glycine removal leaving an amidated C-terminus	-58.0055	8695
+Glu->Ala substitution	-58.0055	8695
+Val->Ser substitution	-12.0364	8684
+Leu/Ile->Thr substitution	-12.0364	8684
+SILAC	4.02219	8684
+Gln->Val substitution	-28.9902	8681
+Met->Thr substitution	-29.9928	8679
+Homoserine	-29.9928	8679
+tri-Methylation	42.047	8678
+Ala->Leu/Ile substitution	42.047	8678
+Propyl	42.047	8678
+Glu->Gly substitution	-72.0211	8678
+Val->Lys substitution	29.0265	8678
+Gly->Val substitution	42.047	8678
+Ser->Leu/Ile substitution	26.052	8677
+Label:2H(7)15N(4)	11.0321	8675
+Val->Arg substitution	57.0327	8674
+Phe->Thr substitution	-46.0207	8668
+Lys->Gln substitution	-0.036386	8666
+Glu->Pro substitution	-31.9898	8663
+4,4,5,5-D4 Lysine	4.02511	8662
+Cys->Asn substitution	11.0337	8661
+Thr->Phe substitution	46.0207	8660
+Gly->Gln substitution	71.0371	8656
+Acrylamide adduct	71.0371	8656
+Glu->Trp substitution	57.0367	8655
+Phe->Trp substitution	39.0109	8653
+Met->Trp substitution	55.0388	8651
+Gln->His substitution	9.00033	8644
+Asp->Pro substitution	-17.9742	8639
+Asn->Thr substitution	-12.9952	8638
+Pro->Gly substitution	-40.0313	8637
+Gln->Trp substitution	58.0207	8631
+Acetate labeling reagent (N-term & K) (heavy form, +3amu)	45.0294	8627
+Leu/Ile->Gly substitution	-56.0626	8624
+Asn->Lys substitution	14.052	8623
+Phe->Gln substitution	-19.0098	8622
+Gln->Ser substitution	-41.0265	8622
+Arg->Gly substitution	-99.0796	8621
+Arg->Trp substitution	29.9782	8620
+Leu/Ile->Gln substitution	14.9745	8615
+Val->Asn substitution	14.9745	8615
+Arg->Glu substitution	-27.0585	8614
+Loss of O2; nitro photochemical decomposition	12.9952	8611
+Thr->Asn substitution	12.9952	8611
+Gln->Asp substitution	-13.0316	8609
+Arg->Pro substitution	-59.0483	8607
+Pro->His substitution	40.0061	8605
+His->Pro substitution	-40.0061	8598
+Removal of initiator methionine from protein N-terminus, then acetylation of the new N-terminus	-89.0299	8598
+Acetyl 4,4,5,5-D4 Lysine	46.0357	8597
+Tyr->Glu substitution	-34.0207	8595
+Lys->Gly substitution	-71.0735	8591
+Leu/Ile->Met substitution	17.9564	8587
+Val->Glu substitution	29.9742	8584
+quinone	29.9742	8584
+Phe->Ser substitution	-60.0364	8580
+Ala->Glu substitution	58.0055	8578
+Iodoacetic acid derivative	58.0055	8578
+Gly->Asp substitution	58.0055	8578
+Asp->Trp substitution	71.0524	8578
+Trp->Pro substitution	-89.0265	8575
+Dimethylation of proline residue	29.0391	8573
+Phe->Asn substitution	-33.0255	8571
+ISD a-series (C-Term)	-46.0055	8566
+Acrolein addition +38	38.0157	8564
+S-carbamoylmethylcysteine cyclization (N-terminus)	39.9949	8563
+Glyoxal-derived hydroimiadazolone	39.9949	8563
+DST crosslinker cleaved by sodium periodate	55.9898	8562
+His->Met substitution	-6.01843	8558
+Trp->Val substitution	-87.0109	8556
+Met->Tyr substitution	32.0228	8556
+Beta-methylthiolation	45.9877	8554
+Gly->Cys substitution	45.9877	8554
+ethyl amino	27.0473	8552
+Thr->Lys substitution	27.0473	8552
+Trp->Phe substitution	-39.0109	8550
+Reduced acrolein addition +58	58.0419	8548
+13C(6) 15N(1) Silac label	7.01716	8548
+Asp->Leu/Ile substitution	-1.94288	8545
+Gln->Phe substitution	19.0098	8544
+Cys->Phe substitution	44.0592	8541
+Asn->Trp substitution	72.0364	8540
+Thr->Arg substitution	55.0534	8539
+carboxyethyl	72.0211	8538
+Dihydroxy methylglyoxal adduct	72.0211	8538
+Gly->Glu substitution	72.0211	8538
+methylglyoxal-derived carboxyethyllysine	72.0211	8537
+Met->Gly substitution	-74.019	8537
+Gly->Pro substitution	40.0313	8533
+Propionaldehyde +40	40.0313	8533
+13C(6) 15N(2) Silac label	8.0142	8532
+Pro->Gln substitution	31.0058	8532
+Asn->Cys substitution	-11.0337	8530
+Oxidised 2H(3) labelled Methionine	19.0137	8526
+Glu->His substitution	8.01632	8521
+His->Gln substitution	-9.00033	8515
+Asn->Arg substitution	42.0582	8511
+glycidamide adduct	87.032	8507
+Azidophenylalanine	41.0014	8506
+pyruvic acid from N-term cys	-33.0037	8498
+Arg->His substitution	-19.0422	8496
+Trp->Arg substitution	-29.9782	8496
+Ala->Trp substitution	115.042	8495
+amidination of lysines or N-terminal amines with methyl acetimidate	41.0265	8494
+Ser->Gln substitution	41.0265	8494
+Ala->Lys substitution	57.0578	8493
+Thr->Trp substitution	85.0316	8493
+Gln->Pro substitution	-31.0058	8492
+Replacement of proton by lithium	6.00818	8490
+dihydroxy	31.9898	8489
+Pro->Glu substitution	31.9898	8489
+Lys->Met substitution	2.94552	8489
+Gln->Leu/Ile substitution	-14.9745	8488
+Asn->Val substitution	-14.9745	8488
+phosphorylation to amine thiol	87.0507	8488
+13C(9) Silac label	9.03019	8484
+Oxidation to nitro	44.9851	8482
+Phe->Gly substitution	-90.0469	8481
+2-hydroxyisobutyrylation	86.0368	8479
+Michael addition of hydroxymethylvinyl ketone to cysteine	86.0368	8479
+Tyr->Cys substitution	-60.0541	8476
+Phe->Ala substitution	-76.0313	8472
+alpha-amino adipic acid	14.9633	8472
+Tyr->Ser substitution	-76.0313	8472
+His->Cys substitution	-34.0497	8470
+propargylamine	37.0316	8468
+Trp->His substitution	-49.0204	8465
+Tyr->Asn substitution	-49.0204	8465
+aminoethylcysteine	59.0194	8461
+Propionate labeling reagent heavy form (+3amu), N-term & K	59.0363	8460
+Val->His substitution	37.9905	8459
+Met->Ala substitution	-60.0034	8459
+Phe->Arg substitution	9.0327	8458
+Monomethylated Arg13C(6) 15N(4)	24.0239	8456
+Loss of arginine due to transpeptidation	-156.101	8453
+Cleavage product of EGS protein crosslinks by hydroylamine treatment	115.027	8453
+13C(5) 15N(1) Silac label	6.01381	8452
+Bu fragment of BuUrBu crosslinker	85.0528	8452
+N-ethyl iodoacetamide-d0	85.0528	8452
+Arg->Phe substitution	-9.0327	8450
+Loss of C-terminal K from Heavy Chain of MAb	-128.095	8450
+Ser->Trp substitution	99.0473	8447
+Trp->Cys substitution	-83.0701	8437
+Bruker Daltonics SERVA-ICPL(TM) quantification chemistry, +10 Da form	115.067	8436
+Arg->Ser substitution	-69.0691	8433
+Michael addition with methylamine	13.0316	8432
+Asp->Gln substitution	13.0316	8432
+Lys->Pro substitution	-31.0422	8430
+Removal of initiator methionine from protein N-terminus	-131.04	8428
+Cleaved and reduced DTBP crosslinker	87.0143	8428
+Dimethylated Arg13C(6) 15N(4)	38.0396	8425
+His->Gly substitution	-80.0374	8424
+Glu->Val substitution	-29.9742	8423
+Tyr->Asp substitution	-48.0364	8420
+Diethylation, analogous to Dimethylation	56.0626	8420
+Gly->Leu/Ile substitution	56.0626	8420
+Ammonium-quenched monolink of BS2-G crosslinker	113.048	8419
+His->Ala substitution	-66.0218	8418
+Dehydroalanine (from Cysteine)	-33.9877	8416
+Met->Pro substitution	-33.9877	8416
+Formation of five membered aromatic heterocycle	-20.0262	8414
+His->Ser substitution	-50.0269	8414
+Trp->Leu/Ile substitution	-72.9952	8412
+Met->His substitution	6.01843	8410
+Cys->Gly substitution	-45.9877	8409
+Lys->Trp substitution	57.9843	8409
+Oxidised 13C4 labelled Methionine	20.0083	8404
+Val->Trp substitution	87.0109	8404
+Mono-methylated lysine labelled with Acetyl_heavy	59.045	8403
+Lys->Phe substitution	18.9735	8402
+SILAC label	11.0506	8400
+Lys->His substitution	8.96395	8400
+cyano	24.9952	8398
+Methionine replacement by azido homoalanine	-4.98632	8397
+13C(6) Silac label	6.02013	8397
+Asp->Phe substitution	32.0415	8392
+Thr->His substitution	36.0112	8387
+Trp->Lys substitution	-57.9843	8380
+Crotonylation	68.0262	8377
+Dehydroalanine (from Tyrosine)	-94.0419	8377
+Pro->Arg substitution	59.0483	8375
+His->Val substitution	-37.9905	8375
+Phe->Pro substitution	-50.0157	8373
+Gln->Lys substitution	0.036386	8371
+maleimide	97.0164	8370
+Ala->Arg substitution	85.064	8366
+Oxidised methionine 13C(1)2H(3) SILAC label	20.0171	8366
+IMID d4	72.0626	8365
+IMID d0	68.0374	8364
+13C4 15N1 label for SILAC	5.01045	8363
+5-hydroxy-N6,N6,N6-trimethyl	59.0497	8362
+His->Glu substitution	-8.01632	8359
+Phe->Leu/Ile substitution	-33.9843	8356
+N-isopropylcarboxamidomethyl	99.0684	8355
+Met->Val substitution	-31.9721	8353
+Cys->Ala substitution	-31.9721	8353
+Tyr->Pro substitution	-66.0106	8353
+Lys->Ser substitution	-41.0629	8351
+Glu->Arg substitution	27.0585	8350
+hypusine	87.0684	8348
+Tyr->Trp substitution	23.016	8347
+Asn->His substitution	23.016	8347
+Phe->Lys substitution	-18.9735	8347
+Arg->Tyr substitution	6.96222	8346
+Tyr->Gln substitution	-35.0048	8343
+Asn->Tyr substitution	49.0204	8343
+His->Trp substitution	49.0204	8343
+Label:2H(6)15N(1)	7.0347	8342
+Asn->Phe substitution	33.0255	8339
+Crotonaldehyde	70.0419	8332
+Pro->Lys substitution	31.0422	8332
+Butyryl	70.0419	8332
+His->Thr substitution	-36.0112	8331
+glyoxal-derived AGE	21.9843	8329
+Tyr->Ala substitution	-92.0262	8328
+tryptophan oxidation to hydroxykynurenin	19.9898	8325
+Prompt loss of side chain from oxidised Met	-48.0034	8323
+Gly->Lys substitution	71.0735	8323
+Tyr->Thr substitution	-62.0157	8323
+Cys alkylation by dimethylaminoethyl halide	71.0735	8323
+Deoxyhypusine	71.0735	8323
+Homoserine lactone	-48.0034	8323
+13C(5) Silac label	5.01677	8321
+persulfide	31.9721	8319
+Val->Met substitution	31.9721	8319
+Ala->Cys substitution	31.9721	8319
+trifluoroleucine replacement of leucine	53.9717	8317
+Phe->Val substitution	-48	8315
+2H(10) label	10.0628	8313
+Trp->Tyr substitution	-23.016	8313
+His->Asn substitution	-23.016	8312
+Sodium adduct	21.9819	8309
+In Bachi as Formylaspargine (typo?)	4.97893	8308
+Phe->Cys substitution and carbamidomethylation	12.9622	8307
+His->Arg substitution	19.0422	8306
+Leu/Ile->His substitution	23.9748	8306
+Gln->Tyr substitution	35.0048	8299
+Asp->His substitution	22.032	8298
+Tyr->Gly substitution	-106.042	8291
+Pro->Phe substitution	50.0157	8285
+Acetyl_13C(6) 15N(2) Silac label	50.0248	8285
+Malonylation	86.0004	8283
+Ser->His substitution	50.0269	8282
+Ser->Phe substitution	60.0364	8279
+Dimethyl-Mono-Medium	31.0472	8278
+N-pyruvic acid 2-iminyl	70.0055	8271
+Acetyl 13C(6) Silac label	48.0307	8268
+Double Carbamidomethylation	114.043	8267
+ubiquitinylation residue	114.043	8267
+Met->Leu/Ile substitution	-17.9564	8255
+Glu->Tyr substitution	34.0207	8253
+His->Asp substitution	-22.032	8251
+Asp->Tyr substitution	48.0364	8244
+Val->Phe substitution	48	8241
+Ala->Met substitution	60.0034	8236
+2-OH-ethyl thio-Ser	60.0034	8236
+Ala->His substitution	66.0218	8235
+Acetyldeoxyhypusine	113.084	8233
+Label:2H(4)13C(1)	5.02846	8232
+Gly->Arg substitution	99.0796	8230
+Water-quenched monolink of BS2-G crosslinker	114.032	8218
+Glutarylation	114.032	8218
+methionine replacement by homopropargylglycine	-21.9877	8218
+Pro->Tyr substitution	66.0106	8208
+Chemical modification of the iodinated sites of thyroglobulin by Suzuki reaction	66.0106	8207
+Dimethyl 13C(6)15N(2) Silac label	36.0455	8207
+Gly->His substitution	80.0374	8197
+methylglyoxal-derived argpyrimidine	80.0262	8187
+Pro->Cys substitution	5.95642	8186
+Gly->Met substitution	74.019	8185
+Gln->Cys substitution	-25.0494	8178
+Leu/Ile->Trp substitution	72.9952	8177
+Replacement of 2 protons by magnesium	21.9694	8174
+Pro->Trp substitution	89.0265	8173
+Piperidination	68.0626	8164
+Acetone chemical artifact	98.0732	8161
+Tyr->Val substitution	-63.9949	8154
+DiMethyl-CHD2	32.0564	8153
+Pro->Met substitution	33.9877	8152
+Val->Cys substitution	3.94077	8146
+Gly->Trp substitution	129.058	8143
+Cys->Gln substitution	25.0494	8139
+Cys->Pro substitution	-5.95642	8132
+Cys->Tyr substitution	60.0541	8130
+deuterium cysteamine modification to S or T	63.0445	8127
+Arg->Asp substitution	-41.0742	8125
+Ub Bromide probe addition	100.064	8121
+Leu/Ile->Phe substitution	33.9843	8109
+Cys->Trp substitution	83.0701	8107
+monoglutamyl	129.043	8093
+Photo-induced Proline adduct	129.043	8093
+Nmethylmaleimidehydrolysis	129.043	8092
+His->Lys substitution	-8.96395	8092
+Tryptophan oxidation to hydroxy-bis-tryptophandione	43.9534	8088
+cysteine oxidation to cysteic acid	47.9847	8080
+Photo-induced Glycine Adduct	89.0113	8079
+Ala->Phe substitution	76.0313	8075
+Ser->Tyr substitution	76.0313	8075
+Acrolein addition +76	76.0313	8075
+His->Leu/Ile substitution	-23.9748	8073
+Bruker Daltonics SERVA-ICPL(TM) quantification chemistry, heavy form	111.042	8072
+Succinic anhydride labeling reagent light form (N-term & K)	100.016	8071
+Methylmalonylation on Serine	100.016	8071
+Ser->Lys substitution	41.0629	8060
+N-ethylmaleimide on cysteines	125.048	8060
+Acrylamide d3	74.0559	8059
+Acetylhypusine	129.079	8058
+carbamidomethylated Cys that undergoes beta-elimination and Michael addition of methylamine	-2.94552	8055
+Met->Lys substitution	-2.94552	8055
+Replacement of 3 protons by aluminium	23.9581	8040
+Nmethylmaleimide	111.032	8039
+BuUr fragment of BuUrBu crosslinker	111.032	8039
+Val->Tyr substitution	63.9949	8028
+DMPO spin-trap nitrone adduct	111.068	8022
+Leu/Ile->Tyr substitution	49.9793	8012
+Gly->Phe substitution	90.0469	8002
+13C(6) 15N(2) (D)9 SILAC label	17.0707	8000
+Ser->Arg substitution	69.0691	7993
+o-toluene	106.042	7990
+Gly->Tyr substitution	106.042	7990
+Cys->His substitution	34.0497	7984
+Thiol fragment of DSSO crosslinker	85.9826	7979
+Arg->Met substitution	-25.0606	7976
+Thr->Tyr substitution	62.0157	7975
+MDA adduct +62	62.0157	7975
+2,5-dimethypyrrole	78.0469	7962
+Lys->Asp substitution	-13.068	7958
+Dimethyl 13C(6) Silac label	34.0514	7953
+Reduced acrolein addition +96	96.0575	7952
+Leu/Ile->Cys substitution	-10.0749	7946
+Cleaved and reduced DSP/DTSSP crosslinker	87.9983	7944
+methionine oxidation to homocysteic acid	33.9691	7934
+Intact BS2-G crosslinker	96.0211	7933
+Ala->Tyr substitution	92.0262	7931
+Tyr->Leu/Ile substitution	-49.9793	7930
+Lys->Tyr substitution	34.9684	7921
+Asp->Asn substitution	-0.984016	7917
+Succinic anhydride labeling reagent, heavy form (+4amu, 4H2), N-term & K	104.041	7916
+d5-phenyl isocyanate	124.068	7908
+Cysteine mercaptoethanol	75.9983	7907
+Acrolein addition +94	94.0419	7904
+Tyr->Arg substitution	-6.96222	7898
+Modification by hydroxylated mechloroethamine (HN-2)	101.084	7896
+D5 N-ethylmaleimide on cysteines	130.079	7891
+N-ethylmaleimide on cysteine sulfenic acid	141.043	7884
+N-Homocysteine thiolactone	117.025	7883
+Replacement of proton by potassium	37.9559	7879
+Met->Arg substitution	25.0606	7879
+Succinic anhydride labeling reagent, heavy form (+4amu, 4C13), N-term & K	104.029	7876
+Beta elimination of alkylated Cys followed by Michael addition of labelled DTT	126.062	7874
+C13 label (Phosphotyrosine)	88.9965	7872
+Carbamidomethylated Cys that undergoes beta-elimination and Michael addition of ethylamine	11.0701	7870
+labeling reagent light form (N-term & K)	104.026	7864
+deuterated Nicotinic Acid	109.048	7864
+Bruker Daltonics SERVA-ICPL(TM) quantification chemistry, medium form	109.047	7863
+Labeling transglutaminase substrate on glutamine side chain	70.0782	7855
+N-Succinimidyl-2-morpholine acetate	127.063	7854
+4-methyl-delta-1-pyrroline-5-carboxyl	109.053	7853
+Acrolein addition +112	112.052	7842
+Arginine replacement by Nitropyrimidyl ornithine	80.9851	7835
+Cys->Val substitution	-3.94077	7835
+Cys->Leu/Ile substitution	10.0749	7830
+pyridylacetyl	119.037	7828
+phenyl isocyanate	119.037	7827
+Asp->Arg substitution	41.0742	7822
+S-pyridylethylation	105.058	7809
+13C(6) 15N(2) Lysine glygly	122.057	7807
+Tryptophan oxidation to dihydroxy-N-formaylkynurenine	63.9797	7804
+2-ammonio-6-[4-(hydroxymethyl)-3-oxidopyridinium-1-yl]- hexanoate	108.021	7804
+Nethylmaleimidehydrolysis	143.058	7790
+Chlorination of tyrosine residues	33.961	7787
+S-(2-monomethylsuccinyl) cysteine	130.027	7786
+S-(2-succinyl) cysteine	116.011	7784
+reaction with methyl vinyl sulfone	106.009	7779
+13C(4) 15N(2) Lysine glygly	120.05	7776
+Ubiquitin vinylmethylester	172.085	7774
+Nicotinic Acid	105.021	7773
+Bruker Daltonics SERVA-ICPL(TM) quantification chemistry, light form	105.021	7773
+tris adduct causes 104 Da addition at asparagine-succinimide intermediate	104.071	7772
+Addition of lysine due to transpeptidation	128.095	7769
+13C6 labeled ubiquitinylation residue	120.063	7750
+Carboxyethylpyrrole	122.037	7747
+Intact DST crosslinker	113.995	7742
+Beta elimination of modified S or T followed by Michael addition of labelled DTT	142.039	7736
+Dehydropyrrolizidine alkaloid (dehydroretronecine) on cysteines	118.066	7735
+DiMethyl-C13HD2	34.0631	7734
+Tyr->Lys substitution	-34.9684	7734
+CLIP_TRAQ_2	141.098	7729
+Propiophenone	132.058	7723
+crotonaldehyde-derived dimethyl-FDP-lysine	122.073	7721
+O-Isopropylmethylphosphonylation	120.034	7718
+Ubiquitination 2H4 lysine	118.068	7717
+Arg->Cys substitution	-53.0919	7710
+modification of the lysine side chain from NH2 to guanidine with a H removed in favor of a benzyl group	132.069	7703
+Water-quenched monolink of DSS/BS3 crosslinker	156.079	7690
+O-methyl amino phosphinate	92.998	7686
+3-fold methylated lysine labelled with Acetyl_heavy	62.0639	7686
+Menadione hydroquinone derivative	172.052	7682
+Modification by hydroxylated tris-(2-chloroethyl)amine (HN-3)	131.095	7678
+Pentose	132.042	7662
+Asp->Lys substitution	13.068	7659
+Intact DSS/BS3 crosslinker	138.068	7655
+Isotope-Coded Dimedone light form	138.068	7655
+iodoacetanilide derivative	133.053	7653
+Azidohomoalanine (AHA) bound to propargylglycine-NH2 (alkyne)	107.077	7652
+N-dimethylphosphate	107.014	7630
+reaction with ethyl vinyl sulfone	120.025	7630
+Beta elimination of alkylated Cys followed by Michael addition of DTT	120.025	7630
+2H(6) 13C(2) Dimethylated Arg13C(6) 15N(4)	46.0839	7623
+S-(2-dimethylsuccinyl) cysteine	144.042	7621
+Condensation product of 3-deoxyglucosone	144.042	7621
+Fucose	146.058	7618
+Methylphosphonylation	77.9871	7617
+Intact DMP crosslinker	122.084	7616
+Lys->Met substitution and sulfoxidation	18.9404	7609
+Replacement of 2 protons by calcium	37.9469	7604
+dimethylation	36.0757	7603
+N-ethyl iodoacetamide-d5	90.0841	7600
+EDT	75.9805	7598
+reaction with phenyl salicylate (PS)	120.021	7593
+Dimethyl-Medium	34.069	7586
+13C labelled iodoacetanilide derivative	139.073	7583
+phosphorylation to pyridyl thiol	121.035	7573
+3-methyl-2-pyridyl isocyanate	134.048	7555
+Leu->Met substitution and sulfoxidation	33.9513	7545
+Addition of arginine due to transpeptidation	156.101	7543
+Side reaction of PG with Side chain of aspartic or glutamic acid	154.074	7527
+Quaternary amine labeling reagent light form (N-term & K)	127.1	7527
+4-trimethyllammoniumbutyryl-	128.108	7524
+5-glutamyl serotonin	159.068	7516
+O-Isopropylphosphorylation	122.013	7513
+hydroxycinnamyl	146.037	7498
+Cys modification by (1-oxyl-2,2,5,5-tetramethyl-3-pyrroline-3-methyl)methanesulfonate (MTSL)	184.08	7488
+Chemical modification of the diiodinated sites of thyroglobulin by Suzuki reaction	132.021	7485
+Hydroxyphenylglyoxal arginine	132.021	7485
+Accurate mass for 115	144.1	7467
+D5 N-ethylmaleimide+water on cysteines	148.09	7454
+Dehydrated 4-Oxononenal Michael adduct	136.089	7451
+phospho-propargylamine	116.998	7450
+Sulfenic acid fragment of DSSO crosslinker	103.993	7449
+mTRAQ light	140.095	7447
+Ammonium-quenched monolink of DSS/BS3 crosslinker	155.095	7447
+Water quenched monolink of DMP crosslinker	140.095	7447
+Representative mass and accurate mass for 116 & 117	144.102	7441
+mTRAQ medium	144.102	7441
+O-Diisopropylphosphorylation	164.06	7440
+Cysteinylation	119.004	7440
+Cys->Arg substitution	53.0919	7435
+O-ethyl, N-dimethyl phosphate	135.045	7424
+glycosyl-L-hydroxyproline	148.037	7422
+6-aminoquinolyl-N-hydroxysuccinimidyl carbamate	170.048	7422
+O-Diethylphosphorylation	136.029	7419
+S-homocysteinylation	133.02	7417
+O-Ethylphosphorylation	107.998	7405
+O-Dimethylphosphorylation	107.998	7405
+Photo-induced Lysine adduct	160.085	7393
+Isotope-Coded Dimedone heavy form	144.106	7390
+octanoyl	126.104	7389
+Loss of ammonia (15N)	-18.0236	7389
+Accurate mass for 114	144.106	7384
+Diphthamide	142.111	7379
+SulfurDioxide	63.9619	7360
+Hexosamine	161.069	7359
+4-hydroxynonenal (HNE)	156.115	7359
+4-Oxononenal (ONE)	154.099	7356
+S-guanylation-2	150.042	7348
+A fixed +1 charge tag attached to the N-terminus of peptides	162.079	7335
+O-pinacolylmethylphosphonylation	162.081	7332
+Tyrosine caged with 2-nitrobenzyl (ONB)	135.032	7320
+Intact BuUrBu crosslinker	196.085	7312
+2,4-diacetamido-2,4,6-trideoxyglucopyranose	228.111	7308
+Lys->Cys substitution and carbamidomethylation	31.9357	7304
+Dehydrated 4-hydroxynonenal	138.104	7296
+Hexose	162.053	7294
+Trp->Met substitution	-55.0388	7289
+3-(carbamidomethylthio)propanoyl	145.02	7279
+membrane protein extraction	159.035	7277
+Addition of N-formyl met	159.035	7277
+Menadione quinone derivative	170.037	7276
+glycosylphosphatidylinositol	123.009	7274
+Lys->Cys substitution	-25.0858	7270
+Photo-induced histidine adduct	169.049	7268
+Sulfenic Acid specific probe	161.097	7263
+N-ethylmaleimideSulfur	157.02	7251
+Propyl:2H(6)	48.0846	7246
+oxidized Arginine biotinylated with biotin hydrazide	199.067	7238
+Water quenched monolink of BuUrBu crosslinker	214.095	7236
+methylglyoxal-derived tetrahydropyrimidine	154.027	7230
+O-Methylphosphorylation	93.982	7223
+Phosphorylation	79.9663	7219
+Water quenched monolink of DST crosslinker	132.006	7211
+Monobromobimane derivative	190.074	7209
+mTRAQ heavy	148.109	7206
+Free monolink of DMP crosslinker	154.111	7203
+Benzyl isothiocyanate	149.03	7195
+Unidentified modification of 216.1002 found in open search	216.1	7186
+naphthalene-2,3-dicarboxaldehyde	175.042	7178
+Quaternary amine labeling reagent heavy (+3amu) form, N-term & K	130.119	7176
+Condensation product of glucosone	160.037	7176
+Phenethyl isothiocyanate	163.046	7169
+Selenium replaces sulfur	47.9444	7147
+Ammonia quenched monolink of DMP crosslinker	139.111	7114
+reaction with phenyl vinyl sulfone	168.024	7109
+Tris-quenched monolink of BS2-G crosslinker	217.095	7107
+Photo-induced Glutamate adduct	161.032	7097
+desthiobiotin modification of lysine	196.121	7092
+transamidation of glycine ethyl ester to glutamine	86.0368	7087
+Applied Biosystems cleavable ICAT(TM) light	227.127	7079
+Thiadiazolydation of Cys	174.025	7071
+N-Acetylhexosamine	203.079	7061
+Gluconoylation	178.048	7055
+Azidohomoalanine coupled to reductively cleaved tag	195.076	7034
+Ammonia quenched monolink of BuUrBu crosslinker	213.111	7027
+Cys->Lys substitution	25.0858	7013
+Aminoethylbenzenesulfonylation	183.035	6996
+Ammonia-quenched monolink of DSSO crosslinker	175.03	6984
+N-ethylmaleimideSulfurWater	175.03	6984
+Photo-induced Methionine Adduct	163.03	6984
+Accurate mass for DiLeu 115 isobaric tag	145.12	6980
+Heptose	192.063	6966
+Heavy Sulfanilic Acid (SA) C13	161.024	6954
+aminotyrosine with sulfation	94.9677	6947
+Biotinylation	226.078	6940
+S-Methyl Methyl phosphorothioate	107.98	6930
+SUMOylation leaving GlyGlyGln	242.102	6927
+reduced 4-Hydroxynonenal	158.131	6914
+Iodoacetic acid derivative w/ 13C label	60.0122	6899
+Beta elimination of modified S or T followed by Michael addition of DTT	136.002	6884
+Iminobiotinylation	225.094	6883
+Intact SMCC cross-link	219.09	6883
+hexuronic acid	176.032	6872
+Cys modified with dipy ligand	225.09	6870
+Intact DTBP crosslinker	172.013	6858
+CLIP_TRAQ_4	244.101	6854
+lapachenole photochemically added to cysteine	240.115	6853
+oxidized Threonine biotinylated with biotin hydrazide	240.104	6833
+O-Sulfonation	79.9568	6820
+S-methyl amino phosphinate	108.975	6802
+addition of GGE	243.086	6802
+oxidized proline biotinylated with biotin hydrazide	258.115	6782
+Lipoyl	188.033	6775
+Unidentified modification of 162.1258 found in open search	162.126	6767
+glycerylphosphorylethanolamine	197.045	6756
+Accurate mass for DiLeu 117 isobaric tag	145.128	6738
+Light Sulfanilic Acid (SA) C12	155.004	6721
+spermidine adduct	128.131	6703
+3-fold methylation with deuterated methyl groups	51.1034	6679
+Shimadzu NBS-13C	159.009	6672
+O-diethylphosphothione	152.006	6668
+o-toluyl-phosphorylation	170.013	6656
+Tris-quenched monolink of DSS/BS3 crosslinker	259.142	6656
+Water quenched monolink of SMCC	237.1	6651
+glycerophospho	154.003	6633
+Intact DSSO crosslinker	158.004	6630
+1-methyl-3-benzoyl-4-hydroxy-4-phenylpiperidine	263.131	6628
+CLIP_TRAQ_3	271.149	6610
+Accurate mass for DiLeu 116 isobaric tag	145.132	6608
+phenyl phosphate	155.998	6586
+Glycosylation with KDO	220.058	6574
+oxidized Lysine biotinylated with biotin hydrazide	241.088	6574
+diglutamyl	258.085	6574
+Native Tandem Mass Tag®	224.152	6570
+D5 N-ethylmaleimide on selenocysteines	178.024	6570
+RNA-protein UVC-crosslinked, hydrofluoride-digested uridine adduct	244.07	6551
+propyl-1,2-dideoxy-2\'-methyl-alpha-D-glucopyranoso-[2,1-d]-Delta2\'-thiazoline	232.064	6539
+lipid	154.136	6535
+Unidentified modification of 234.0742 found in open search	234.074	6532
+carbamidomethylated form of reductively cleaved tag coupled to azidohomoalanine	252.097	6493
+3-methyl-5-(methylamino)-1,3-diphenylpentan-1-one	265.147	6488
+Sec Iodoacetamide derivative	104.966	6465
+Intact EGS cross-linker	226.048	6460
+Water-quenched monolink of DSSO crosslinker	176.014	6446
+3-fold methylation with fully labelled methyl groups	54.1135	6444
+2-ethyl-3-hydroxy-1,3-diphenylpentan-1-one	266.131	6438
+O-dimethylphosphothione	123.975	6437
+Sixplex Tandem Mass Tag®	229.163	6430
+Accurate mass for DiART6plex 115	217.157	6428
+APTA-d0	171.15	6401
+Intact or monolink BMOE crosslinker	220.048	6387
+Reaction with dimethylarsinous (AsIII) acid	103.961	6385
+Duplex Tandem Mass Tag®	225.156	6371
+DTT adduct of cysteine	151.997	6343
+Water quenched monolink of EGS cross-linker	244.058	6339
+3-hydroxybenzyl phosphate	186.008	6332
+Accurate mass for DiLeu 118 isobaric tag	145.14	6329
+EAPTA d0	184.158	6322
+N-Acetylmuramic acid	275.101	6317
+Applied Biosystems cleavable ICAT(TM) heavy	236.157	6305
+biotin hydrazide labeled acrolein addition +298	298.146	6292
+Triton synthetic polymer terminus	188.157	6264
+Unidentified modification of 210.1616 found in open search	210.162	6263
+Accurate mass for DiART6plex 117	217.162	6260
+sulfonation of N-terminus	135.983	6254
+Cysteine Adduct	151.994	6246
+Representative mass and accurate mass for 114	217.163	6243
+Chemical reaction with 2,4-dinitro-1-chloro benzene (DNCB)	166.001	6236
+Modified GMBS X linker	267.158	6219
+Native cysteine-reactive Tandem Mass Tag®	299.167	6211
+Michael addition of t-butyl hydroxylated BHT (BHTOH) to C, H or K	234.162	6185
+5-dimethylaminonaphthalene-1-sulfonyl	233.051	6170
+Pent(2)	264.085	6159
+Quaternary amine labeling reagent heavy form (+6amu), N-term & K	133.137	6143
+Michael addition of BHT quinone methide to Cysteine and Lysine	218.167	6122
+O-methylphosphothione	109.959	6111
+Tris quenched monolink of BuUrBu crosslinker	317.159	6103
+Thio Ether Formation - BTP Adduct	316.138	6071
+Replacement of 2 protons by iron	53.9193	6064
+Shimadzu NBS-12C	152.988	6063
+Oxidized arginine biotinylated with biotin-LC-hydrazide, reduced	312.151	6057
+Accurate mass for DiART6plex 116 and 119	217.169	6055
+Oxidized arginine biotinylated with biotin-LC-hydrazide	310.135	6038
+Side reaction of PGPG with Side chain of aspartic or glutamic acid	308.148	6033
+Replacement of 2 protons by nickel	55.9197	6032
+Levuglandinyl - arginine hydroxylactam adduct	306.172	6003
+cysteine-reactive Sixplex Tandem Mass Tag®	304.177	5989
+was PentylamineBiotin	311.167	5927
+biotinoyl-iodoacetyl-ethylenediamine	326.141	5920
+Tris-quenched monolink of DSSO crosslinker	279.078	5912
+N-acetyl neuraminic acid	291.095	5911
+Ubiquitin D (FAT10) leaving after chymotrypsin digestion Cys-Ile-Gly-Gly	330.136	5889
+Levuglandinyl - arginine lactam adduct	290.177	5887
+Bisphenol A diglycidyl ether derivative	340.167	5862
+SUMOylation leaving GlnThrGlyGly	343.149	5847
+Accurate mass for DiART6plex 118	217.175	5845
+Super Heavy Tandem Mass Tag	235.177	5821
+Hex1dHex1	308.111	5821
+Levuglandinyl-lysine anhydrolactam adduct	314.188	5820
+N-ethylmaleimide on selenocysteines	172.992	5816
+NHS-LC-Biotin	339.162	5814
+(cis,cis-delta 5, delta 8)-tetradecadienoyl	206.167	5810
+APTA d3	174.169	5764
+Hex Pent	294.095	5748
+Levuglandinyl-lysine anhyropyrrole adduct	298.193	5746
+Intact DFDNB crosslinker	163.986	5744
+Thiophosphorylation	95.9435	5738
+Carbamidomethylated DTT modification of cysteine	209.018	5716
+Biotin polyethyleneoxide amine	356.188	5694
+ESP-Tag light d0	338.178	5689
+Oxidized lysine biotinylated with biotin-LC-hydrazide, reduced	354.173	5684
+cis-14-hydroxy-10,13-dioxo-7-heptadecenoic ester	294.183	5680
+Unidentified modification of 306.0952 found in open search	306.095	5675
+Oxidized lysine biotinylated with biotin-LC-hydrazide	352.157	5663
+PLP bound to lysine reduced by sodium borohydride (NaBH4) to create amine linkage	231.03	5662
+andrographolide with the loss of H2O	332.199	5638
+Native TMTpro Tandem Mass Tag	295.19	5638
+Levuglandinyl - lysine lactam adduct	332.199	5638
+3,4-didehydroretinylidene	264.188	5616
+Accurate mass for 115, 118, 119 & 121	304.199	5605
+Adduct of phenylglyoxal with Arg	266.058	5568
+Biotin-Phenol	361.146	5555
+Lactosylation	324.106	5551
+Oxidized Proline biotinylated with biotin-LC-hydrazide	369.183	5546
+Pent HexNAc	335.122	5533
+HexNAc1dHex1	349.137	5526
+N-glycoyl neuraminic acid	307.09	5492
+Levuglandinyl-lysine pyrrole adduct	316.204	5485
+Levuglandinyl - lysine hydroxylactam adduct	348.194	5470
+phosphate-ribosylation	212.009	5450
+Dichlorination	67.9221	5450
+Representative mass and accurate mass for 113, 114, 116 & 117	304.205	5436
+nucleophilic addtion to cytopiloyne	362.137	5409
+Tween 20 synthetic polymer terminus	165.164	5400
+carbobenzoxy-L-glutaminyl-glycine	320.101	5395
+hydroxyfarnesyl	220.183	5386
+NP-40 synthetic polymer terminus	220.183	5386
+TMTpro 16plex Tandem Mass Tag	304.207	5371
+Replacement of proton by copper	61.9218	5368
+2,3,4,6-tetra-O-Acetyl-1-allyl-alpha-D-galactopyranoside modification of cysteine	372.142	5362
+Oxidized proline biotinylated with biotin-LC-hydrazide, reduced	371.199	5357
+C-terminal homoserine lactone and two aminohexanoic acids	309.205	5342
+Monolink of SMCC terminated with 3-(dimethylamino)-1-propylamine	321.205	5312
+Quaternary amine labeling reagent heavy form (+9amu), N-term & K	136.156	5304
+(cis-delta 5)-tetradecaenoyl	208.183	5294
+Cresyl-Saligenin-phosphorylation	276.055	5292
+Intact DSP/DTSSP crosslinker	173.981	5287
+N-iodoacetyl, p-chlorobenzyl-13C6-glucamine	351.118	5233
+Biotinyl-iodoacetamidyl-3,6-dioxaoctanediamine	414.194	5208
+Pyridoxal phosphate	229.014	5205
+Native iodoacetyl Tandem Mass Tag®	324.216	5200
+Nitroso Sulfamethoxazole Sulphenamide thiol adduct	251.036	5193
+Replacement of 3 protons by iron	52.9115	5175
+Hex1HexNAc1	365.132	5166
+glucosylgalactosyl hydroxylysine	340.101	5150
+retinal	266.203	5103
+Unidentified modification of 248.1986 found in open search	248.199	5093
+covalent linkage of maleimidyl coumarin probe (Molecular Probes D-10253)	383.148	5086
+(-)-dehydroepigallocatechin	287.056	5074
+nucleophilic addition to cytopiloyne+H2O	380.147	5069
+derivatization by N-term modification using 3-Sulfobenzoic succinimidyl ester	183.983	5063
+Pierce EZ-Link Biotin-HPDP	428.192	5035
+Farnesylation	204.188	5004
+N-iodoacetyl, p-chlorobenzyl-12C6-glucamine	345.098	4997
+HexNAc2	406.159	4979
+phosphoglycosyl-D-mannose-1-phosphoryl	242.019	4947
+Water quenched monolink of DSP/DTSSP crosslinker	191.991	4923
+glutathione disulfide	305.068	4920
+Ubiquitination	383.228	4920
+Sixplex iodoacetyl Tandem Mass Tag®	329.227	4914
+Nitroalkylation by Nitro Linoleic Acid	325.225	4903
+triglutamyl	387.128	4886
+d9-4-trimethyllammoniumbutyryl-	137.164	4876
+Super Heavy TMTpro	313.231	4842
+spermine adduct	185.189	4804
+Applied Biosystems original ICAT(TM) d0	442.225	4800
+Replacement of 2 protons by zinc	61.9135	4798
+N-acetylglucosamine-1-phosphoryl	283.046	4778
+Phosphopantetheine	340.086	4749
+addition of lophotoxin to tyrosine	416.147	4739
+Myristoylation	210.198	4714
+6-N-biotinylaminohexyl isopropyl phosphate	447.196	4664
+BisANS with loss of both sulfonates	434.178	4654
+beta-Funaltrexamine	454.21	4635
+LeumethylArgGlyGly	397.244	4617
+Puromycin	453.212	4617
+Hex HexA	338.085	4605
+selenyl	79.9165	4597
+EAPTA d5	189.189	4577
+Biotin_PEG4	473.22	4545
+3-phosphoglyceryl	167.982	4519
+High molecular absorption maleimide label for proteins	474.251	4494
+Nitroso Sulfamethoxazole Sulfinamide thiol adduct	267.031	4473
+dipyrrolylmethanemethyl	418.138	4471
+Sumo mutant Smt3-WT tail following trypsin digestion	484.228	4460
+ESP-Tag heavy d10	348.24	4450
+Brij 35 synthetic polymer terminus	168.188	4441
+was Biotin-PEO4-hydrazide	487.246	4433
+SUMOylation by Giardia lamblia	469.228	4433
+was Biotin-maleimide	449.173	4429
+(3-aminopropyl)(L-aspartyl-1-amino)phosphoryl-5-adenosine	386.11	4399
+2,4-Dinitrobenzenesulfenyl	198.981	4387
+Biot_LC_LC	452.246	4381
+O3S1HexNAc1	283.036	4360
+Gygi ICAT(TM) d0	486.251	4340
+Nitroalkylation by Nitro Oleic Acid	327.241	4334
+bromination	77.9105	4242
+Carboxymethylated DTT modification of cysteine	210.002	4239
+Phosphogluconoylation	258.014	4218
+LeudimethylArgGlyGly	411.259	4215
+Modification of cystein by withaferin	470.267	4208
+Hex:1 Pent:2 Me:1	440.153	4203
+High molecular absorption label for proteins	458.162	4181
+palmitoleyl	236.214	4176
+Isotope Distribution Encoded Tag	214.99	4170
+bis(hydroxphenylglyoxal) arginine	282.053	4166
+tri nitro benzene	210.987	4135
+Hex Pent(2)	426.137	4128
+Photocleavable Biotin + GalNAz on O-GlcNAc	502.202	4059
+4-sulfophenyl isothiocyanate (Heavy C13)	220.991	3993
+Mass Defect Tag on lysine e-amino	253.01	3973
+Applied Biosystems original ICAT(TM) d8	450.275	3967
+HexNAc1dHex2	495.195	3933
+adduction of aflatoxin B1 Dialdehyde to lysine	310.048	3928
+Hex2dHex1	470.164	3899
+Cytidine monophosphate	305.041	3867
+Hex NeuAc ---OR--- HexNAc Kdn	453.148	3851
+AMP	329.053	3809
+EDT-iodo-PEO-biotin	490.174	3763
+Maleimide-Biotin	525.226	3745
+Maleimide-Biotin + Water	543.236	3738
+Mercury Mercaptan	201.971	3725
+desthiobiotin fluorophosphonate	443.291	3713
+Nalpha-(3-maleimidylpropionyl)biocytin	523.21	3685
+[3-(2,5)-Dioxopyrrolidin-1-yloxycarbonyl)-propyl]dimethyloctylammonium	227.225	3682
+Hex1HexNAc1dHex1	511.19	3638
+EZ-Link Sulfo-NHS-SS-Biotin	389.09	3625
+Diaminopimelic acid-DSP monolinked	364.076	3585
+HexNAc NeuAc	494.175	3574
+Maleimide-Biotin + 2Water	561.247	3551
+Hex3	486.158	3523
+Hex HexNAc dHex Me	525.206	3506
+Tween 80 synthetic polymer terminus	263.237	3501
+Sulfo-SBED Label Photoreactive Biotin Crosslinker	548.224	3492
+Gygi ICAT(TM) d8	494.301	3491
+Palmitoylation	238.23	3463
+Hex HexNAc dHex Me(2)	539.221	3459
+Sulfo-SBED Label Photoreactive Biotin Crosslinker minus Hydrogen	546.208	3359
+phycocyanobilin	586.279	3357
+Hex NeuGc	469.143	3344
+phycoerythrobilin	588.295	3333
+10-ethoxyphosphinyl-N-(biotinamidopentyl)decanamide	572.316	3329
+HexNAc2dHex1	552.217	3313
+Hex(2) HexNAc	527.185	3311
+HexNAc NeuGc	510.17	3286
+phytochromobilin	584.263	3271
+Heavy IDBEST tag for quantitation	298.023	3253
+Hex(2) HexNAc Me	541.201	3225
+Geranyl-geranyl	272.25	3213
+tetraglutamyl	516.17	3181
+4-sulfophenyl isothiocyanate	214.971	3153
+SUMOylation by SUMO-2/3	599.266	3135
+4-hydroxy-2-nonenal and biotinamidohexanoic acid hydrazide, reduced	511.319	3122
+uridine phosphodiester	306.025	3067
+Simulate peptide-RNA conjugates	324.036	3056
+fluorescein-hexanoate-NHS hydrolysis	471.132	3042
+phospho-guanosine	345.047	3027
+Biotin polyethyleneoxide (n=3) alkyne	578.318	3023
+5-Iodoacetamidofluorescein (Molecular Probe, Eugene, OR)	387.074	3021
+SUMOylation by SUMO-1	600.25	3019
+Hex1HexNAc2	568.212	2987
+pyrophosphorylation of Ser/Thr	159.933	2877
+Light IDBEST tag for quantitation	296.016	2844
+Hex Pent(3) Me	572.195	2740
+heavy tris(2,4,6-trimethoxyphenyl)phosphonium acetic acid N-hydroxysuccinimide ester derivative	581.211	2740
+Alkylation by biotinylated form of phenacyl bromide	626.264	2663
+TAMRA fluorophosphonate modification of serine	659.312	2631
+HexNAc(3)	609.238	2614
+Unidentified modification of 249.981 found in open search	249.981	2593
+Hex Pent(3)	558.18	2540
+Replacement of proton by silver	105.897	2528
+Hex HexNAc Phos	445.099	2521
+O-Dichloroethylphosphate	203.951	2499
+Cy3 CyDye DIGE Fluor saturation dye	672.298	2483
+Hex2 dHex2	616.221	2480
+Hex HexA HexNAc	541.164	2458
+O3-(riboflavin phosphoryl)	438.094	2446
+Ub Fluorescein probe addition	597.21	2435
+EDT-maleimide-PEO-biotin	601.206	2434
+H1O3P1Hex2	404.072	2423
+tris(2,4,6-trimethoxyphenyl)phosphonium acetic acid N-hydroxysuccinimide ester derivative	572.181	2398
+S-guanylation	343.032	2383
+(Iodo)-uracil MP	322.02	2376
+S-(4a-FMN)	456.105	2337
+Hex(2) Pent(2) Me	602.206	2313
+Cy5 CyDye DIGE Fluor saturation dye	684.298	2273
+Hex(2) Pent(2)	588.19	2226
+Hex HexNAc Sulf	445.089	2191
+Hex NeuAc Pent	585.19	2173
+HexNAc(2) Sulf	486.116	2162
+was ChromoBiotin	695.31	2129
+Brij 58 synthetic polymer terminus	224.25	2122
+thiophosphate labeled with biotin-HPDP	525.143	2077
+Hex(2) O(3) S	404.062	2073
+Hex3dHex1	632.216	2051
+HexNAc2dHex2	698.275	1997
+fluorescein-5-thiosemicarbazide	421.073	1995
+dHex Hex(2) HexNAc	673.243	1995
+Hex(2) NeuAc ---OR--- Hex HexNAc Kdn	615.201	1987
+Iodination	125.897	1961
+Methyl-PEO12-Maleimide	710.384	1899
+Fluorescein-tyramine adduct by peroxidase activity	493.116	1894
+was 15dB-biotin	626.387	1890
+flavin mononucleotide	454.089	1835
+Hex1HexNAc1NeuAc1	656.228	1834
+fluorescent dye that labels cysteines	682.246	1772
+fluorescein-5-maleimide	427.069	1738
+Hex1HexNAc2dHex1	714.269	1701
+Hex1HexNAc2Pent1	700.254	1655
+Hex(4)	648.211	1650
+NHS ester linked Green Fluorescent Bodipy Dye	758.381	1636
+Hex(3) HexNAc Me	703.253	1613
+Azidohomoalanine (AHA) bound to DDDDK-propargylglycine-NH2 (alkyne)	695.28	1605
+HexNAc(2) NeuAc	697.254	1604
+Hex(3) HexNAc	689.238	1603
+Unidentified modification of 301.9864 found in open search	301.987	1545
+Hex HexNAc NeuGc	672.223	1531
+Ac Hex HexNAc NeuAc	698.238	1487
+Hex2HexNAc2	730.264	1475
+heme	616.177	1457
+HexNAc(2) NeuGc	713.249	1436
+dHex HexNAc(3)	755.296	1366
+dHex Hex(2) HexA	646.196	1342
+Unidentified modification of 420.0506 found in open search	420.052	1341
+was PGA1-biotin	660.428	1215
+Hex HexNAc(3)	771.291	1187
+(-)-epigallocatechin-3-gallate	456.069	1174
+hydroxyheme	614.162	1140
+Cysteine modifier	820.336	1103
+Cy3 Maleimide mono-Reactive dye	753.263	1071
+HexNAc(4)	812.317	1057
+SUMOylation by SUMO-2/3 (formic acid cleavage)	845.403	1053
+HexNAc Kdn(2) ---OR--- Hex(2) HexNAc HexA	703.217	989
+dHex(2) Hex(3)	778.274	979
+Hex HexA HexNAc(2)	744.244	926
+Glycosylation with IME linked Hex(2) NeuAc	688.2	922
+dHex Hex HexNAc Kdn ---OR--- Hex(2) dHex NeuAc	761.259	921
+cholesterol ester	368.344	850
+dHex Hex HexNAc NeuAc	802.286	838
+dHex(2) Hex(2) HexNAc	819.301	808
+HexNAc(3) Sulf	689.195	804
+Hex HexNAc(2) Sulf	648.168	761
+Hex(2) HexNAc Sulf	607.142	760
+Hex4dHex1	794.269	755
+Hex1HexNAc2dHex2	860.327	725
+Hex1HexNAc2dHex1Pent1	846.312	719
+dHex Hex HexNAc NeuGc ---OR--- Hex(2) HexNAc NeuAc	818.28	665
+dHex Hex(3) HexNAc	835.296	657
+Hex3HexNAc1Pent1	821.28	630
+dHex(2) Hex(2) HexA	792.254	615
+Hex2HexNAc2Pent1	862.307	614
+Intact DADPS Biotin Alkyne tag	922.465	601
+Hex HexNAc(2) NeuAc	859.307	600
+Hex2HexNAc2dHex1	876.322	593
+Biotin-PEG11-maleimide	921.462	570
+Hex(5)	810.264	563
+dHex Hex HexNAc(3)	917.349	486
+Hex HexNAc(2) NeuGc	875.302	483
+HexNAc NeuGc(2)	817.26	482
+Hex(2) HexNAc NeuGc	834.275	477
+Iodoacetamide derivative of stilbene (reaction product with thiol)	452.035	467
+Hex(4) HexNAc	851.291	450
+M3/Man3	892.317	439
+dHex HexNAc(4)	958.375	410
+dHex(2) Hex HexNAc Kdn	907.317	405
+dHex Hex(2) HexA HexNAc	849.275	391
+Hex(2) HexNAc Pent HexA	835.259	367
+Hex(2) HexNAc(3)	933.344	366
+ExacTag Thiol label mass for 2-4-7-10 plex	972.365	350
+dHex Hex HexNAc(2) Sulf	794.226	328
+maleimide-3-saccharide	969.366	316
+dHex(2) HexNAc(2) Kdn	948.343	305
+dHex Hex(2) HexNAc Sulf	753.2	299
+Hex HexNAc Kdn Sulf	695.158	289
+HexNAc(2) NeuAc Sulf	777.211	275
+Hex(4) HexA	824.243	274
+Hex(3) HexNAc HexA	865.27	267
+dHex(2) Hex(4)	940.327	267
+Hex HexNAc NeuAc Sulf	736.184	252
+Hex(4) Phos	728.178	243
+dHex Hex HexNAc(2) Kdn ---OR--- Hex(2) HexNAc dHex NeuAc	964.338	231
+Hex HexNAc NeuAc(2) ---OR--- Hex HexNAc(3) HexA	947.323	226
+HexNAc(5)	1015.4	219
+dHex Hex HexNAc(2) NeuAc	1005.36	208
+ADP  Ribose addition	541.061	199
+Hex5dHex1	956.322	199
+4,4\'-dianilino-1,1\'-binaphthyl-5,5\'-disulfonic acid	594.092	191
+Hex(2) HexNAc(2) Sulf	810.221	190
+dHex Hex(2) HexNAc(2) Pent	1008.36	179
+dHex(2) Hex(2) HexNAc(2)	1022.38	178
+Hex HexNAc(3) Sulf	851.248	177
+Hex HexNAc NeuAc NeuGc	963.318	164
+Hex(2) HexNAc(2) NeuAc ---OR--- dHex Hex HexNAc(2) NeuGc	1021.36	140
+Ac Hex HexNAc NeuAc(2)	989.334	123
+dHex Hex(3) HexNAc(2)	1038.38	122
+dHex(2) Hex HexNAc(3)	1063.41	121
+HexA(2) HexNAc(3)	961.302	115
+Hex(3) HexNAc(2) Pent	1024.36	115
+Dibromo	155.821	114
+Hex HexNAc NeuGc(2)	979.313	113
+Side reaction of HisTag	1106.49	105
+dHex(2) Hex(2) HexA HexNAc	995.333	103
+Hex(5) HexNAc	1013.34	102
+dHex Hex(2) HexNAc(3)	1079.4	102
+Hex HexNAc(3) NeuAc	1062.39	101
+Hex(2) HexA Pent Sulf	712.137	100
+Hex HexNAc(2) dHex(2) Sulf	940.284	99
+dHex Hex(4) HexA	970.301	90
+Hex(2) HexNAc(2) NeuGc	1037.35	82
+dHex Hex(2) HexNAc(2) Sulf	956.279	76
+dHex Hex(3) HexA HexNAc	1011.33	74
+Hex(4) HexNAc(2)	1054.37	74
+Ac(2) Hex HexNAc NeuAc(2)	1031.34	69
+dHex Hex HexNAc(4)	1120.43	68
+Hex(5) Phos	890.23	68
+Hex(2) HexA HexNAc Sulf	783.174	67
+Hex HexNAc(3) NeuGc	1078.38	65
+dHex Hex(3) HexNAc Sulf	915.253	60
+ExacTag Amine label mass for 2-4-7-10 plex	1046.35	58
+dHex Hex(2) HexA HexNAc(2)	1052.35	58
+diacylglycerol	576.512	58
+Hex(3) HexNAc(3)	1095.4	57
+Hex(5) HexA	986.296	56
+microcin E492 siderophore ester from serine	831.197	55
+Hex(4) HexA HexNAc	1027.32	54
+dHex Hex HexA HexNAc(3)	1093.38	53
+dHex Hex HexNAc(3) Sulf	997.306	53
+Hex(3) HexNAc(2) Phos	972.284	51
+dHex(2) Hex HexNAc(2) Kdn ---OR--- Hex(2) HexNAc dHex(2) NeuAc	1110.4	50
+Hex(2) HexNAc(4)	1136.42	45
+dHex(3) Hex(3) HexNAc	1127.41	44
+Hex HexNAc(2) NeuAc Sulf	939.264	42
+SUMOylation by SUMO-1 (formic acid cleavage)	1203.58	40
+dHex(2) Hex HexNAc(2) NeuAc	1151.42	35
+dHex HexNAc(5)	1161.45	33
+dHex(2) Hex(4) HexNAc	1143.41	32
+Hex(2) HexNAc(3) Sulf	1013.3	31
+dHex Hex(2) HexA HexNAc Sulf	929.232	30
+dHex Hex(4) HexNAc Pent	1129.39	27
+dHex(2) Hex HexNAc(2) NeuGc ---OR--- Hex(2) HexNAc(2) dHex NeuAc ---OR--- Hex HexNAc(3) dHex Kdn	1167.42	26
+Hex6dHex1	1118.37	26
+dHex(2) Hex(3) HexNAc Sulf	1061.31	22
+Flavin adenine dinucleotide	783.141	22
+Hex HexNAc(2) NeuAc(2)	1150.4	22
+dHex Hex HexNAc(3) NeuAc	1208.44	21
+dHex(2) Hex(3) HexNAc(2)	1184.43	21
+dHex(3) Hex(2) HexNAc(2)	1168.44	21
+dHex Hex(3) HexNAc(2) Pent	1170.42	20
+Hex(4) HexNAc(2) Pent	1186.41	19
+dHex(2) Hex(2) HexNAc(3)	1225.46	15
+di-Iodination	251.793	15
+dHex Hex(2) HexNAc(3) Sulf	1159.36	15
+dHex Hex(3) HexNAc(3)	1241.45	14
+Unidentified modification of 176.7462 found in open search	176.745	14
+Hex(3) HexNAc(3) Pent	1227.44	14
+dHex Hex HexNAc(2) NeuAc Sulf	1085.32	13
+dHex Hex(2) HexNAc(4)	1282.48	12
+dHex Hex HexNAc(3) NeuGc ---OR--- Hex(2) HexNAc(3) NeuAc	1224.44	11
+dHex Hex(2) HexNAc(2) NeuGc ---OR--- Hex(3) HexNAc(2) NeuAc	1183.41	11
+Hex(3) HexNAc(2) NeuAc	1183.41	11
+Hex(2) HexNAc NeuGc(2)	1141.37	10
+M5/Man5	1216.42	8
+dHex(2) Hex(2) HexNAc(2) Kdn	1272.45	8
+Ubiquitin D (FAT10) leaving after trypsin digestion Gly-Asn-Leu-Leu-Phe-Leu-Ala-Cys-Tyr-Cys-Ile-Gly-Gly	1324.63	8
+Cysteine modified Coenzyme A	765.1	7
+phosphoribosyl dephospho-coenzyme A	881.147	7
+bis-((N-iodoacetyl)piperazinyl)sulfonerhodamine	713.093	7
+Hex(6) HexNAc	1175.4	7
+Hex HexNAc NeuAc(3)	1238.42	6
+dHex(2) HexNAc(5)	1307.51	6
+dHex(2) Hex(2) HexNAc(2) Sulf	1102.34	6
+dHex(2) Hex(2) HexNAc(2) NeuGc ---OR--- Hex(3) HexNAc(2) dHex NeuAc ---OR--- Hex(2) HexNAc(3) dHex Kdn	1329.47	6
+hydrogenase diiron subcluster	342.787	6
+dHex Hex HexNAc(2) NeuAc(2)	1296.46	6
+A2/G0	1298.48	6
+Thiol-reactive dye for fluorescence labelling of proteins	940.2	5
+dHex Hex(4) HexNAc(2)	1200.43	5
+dHex Hex(3) HexNAc(2) Sulf	1118.33	5
+Hex(4) HexNAc(3)	1257.45	5
+dHex(2) Hex(3) HexNAc(3)	1387.51	4
+dHex(2) Hex(2) HexNAc(2) NeuAc ---OR--- Hex HexNAc(3) dHex(2) Kdn	1313.48	4
+maleimide-5-saccharide	1293.47	4
+Hex(2) HexNAc(2) NeuAc(2)	1312.46	4
+Hex(6) Phos	1052.28	4
+Hex(2) HexA NeuAc Pent Sulf	1003.23	4
+dHex Hex(2) HexNAc NeuAc(2)	1255.43	4
+dHex(3) HexNAc(3) Kdn	1297.48	4
+dHex(3) Hex HexNAc(2) Kdn	1256.45	4
+Hex(2) HexNAc(2) NeuAc Sulf	1101.32	4
+dHex Hex(3) HexA HexNAc(2)	1214.41	4
+tetraiodo	595.613	4
+M6/Man6	1378.48	3
+Hex(3) HexNAc(3) Sulf	1175.35	3
+Hex(2) HexNAc(5)	1339.5	3
+dHex(2) Hex(4) HexNAc(2)	1346.49	3
+dHex Hex(5) HexNAc(2)	1362.48	3
+S-diphytanylglycerol diether	634.663	3
+Hex(2) HexNAc(3) NeuAc NeuGc	1531.53	2
+dHex Hex(2) HexNAc(2) NeuAc Sulf	1247.37	2
+Hex(2) HexNAc(3) NeuGc	1240.43	2
+triiodo	469.716	2
+Sulf dHex Hex HexNAc(4)	1200.39	2
+dHex(2) Hex(3) HexNAc(2) Sulf	1264.39	2
+dHex(2) Hex(3) HexNAc(3) NeuAc ---OR--- Hex(2) HexNAc(4) dHex(2) Kdn	1678.61	2
+dHex(2) Hex(2) HexNAc(3) Sulf	1305.42	2
+dHex Hex(2) HexNAc(2) NeuAc(2)	1458.51	2
+tri-Iodination	377.69	2
+dHex(2) Hex HexNAc(4) Sulf	1346.44	2
+Hex HexNAc(3) NeuAc(2)	1353.48	2
+Hex(5) HexNAc(3)	1419.5	2
+dHex(3) Hex(2) HexNAc(2) Kdn	1418.51	1
+A3	1501.56	1
+dHex Hex(3) HexA HexNAc(3) Sulf	1497.44	1
+FA2/G0F	1444.53	1
+dHex Hex(6) HexNAc(2)	1524.53	1
+Hex(3) HexNAc(3) NeuAc ---OR--- Hex(2) HexNAc(3) dHex NeuGc ---OR--- Hex(2) HexNAc(4) Kdn	1386.49	1
+Hex HexNAc(2) NeuAc(2) Sulf	1230.36	1
+dHex(3) Hex(3) HexNAc(3) NeuAc	1824.67	1
+Hex(2) HexNAc(3) NeuAc Sulf	1304.4	1
+dHex Hex(3) HexA HexNAc Sulf	1091.28	1
+dHex Hex(2) HexNAc(3) NeuAc	1370.5	1
+dHex(4) Hex HexNAc(2) Kdn	1402.51	1
+Hex(2) HexNAc(2) NeuAc(2) Sulf	1392.41	1
+dHex(2) Hex(2) HexNAc(2) Sulf(2)	1182.29	1
+dHex Hex(3) HexNAc(4) Sulf	1524.49	1
+dHex(4) Hex HexNAc Kdn(2)	1449.5	1
+dHex(3) Hex(2) HexNAc(3)	1371.52	1
+Hex(3) HexNAc(3) NeuGc	1402.49	1
+Hex(4) HexNAc(3) Pent	1389.49	1
+dHex Hex(4) HexA HexNAc(2)	1376.46	1
+molybdopterin	521.884	1
+Hex(2) HexNAc(3) NeuAc(2)	1515.53	1
+Hex HexNAc NeuGc(3)	1286.4	1
+dHex Hex(5) HexNAc(2) Pent	1494.52	1
+dHex(2) Hex(3) HexNAc(3) Pent	1519.55	1
+Hex(3) HexNAc(4) Sulf	1378.43	1
+Hex(9)	1458.48	1
+dHex Hex(4) HexNAc(2) Pent	1332.47	1
+Hex(5) HexNAc(2) Phos	1296.39	1
+Hex(3) HexNAc(5) Sulf	1581.51	1
+N-acyl diglyceride cysteine	788.726	1
+Hex(6) HexNAc(2) Phos	1458.44	1
