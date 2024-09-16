@@ -1,0 +1,5 @@
+Coverage: 0.724913 FDR: 0.200514 Masked: 1
+De Novo Sequence: M+15.995ATNAAAQNALKK
+Search Sequence: VTC(Carbamidomethyl)TNAELVKGR
+Modified Sequence: M(Oxidation)ATNAAAQNAIKK 
+
