@@ -1,0 +1,5 @@
+Coverage: 0.03996 FDR: 0.0872593 Masked: 1
+De Novo Sequence: EEGDELYSSLLK
+Search Sequence: KAFFDANVGPSPK
+Modified Sequence: KLNSM(Oxidation)VERQEK 
+
