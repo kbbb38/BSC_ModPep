@@ -1,0 +1,5 @@
+Coverage: 0.0696653 FDR: 0.0761581 Masked: 1
+De Novo Sequence: NLM+15.995TSELHNTVK
+Search Sequence: LNLDNFPSQAAGR
+Modified Sequence: NLM(Oxidation)TSEIHNTVK 
+
