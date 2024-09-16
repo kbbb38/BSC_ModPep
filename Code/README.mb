@@ -1,0 +1,10 @@
+# Code
+
+Um die einzelnen Implementierungen in OpenMS benutzen zu können muss die jeweilige Datei in den Ordner OpenMS/src/topp hinzugefügt werden. Zudem muss die Datei executables.cmake um den Namen der Datei ergänzt werden.
+
+## Ansätze
+Ansatz 1: Abhängige PeptidSuche ∆M: ModPep_DP \
+Ansatz 1: Abhängige Peptidsuche ∆RT: ModPep_RT \
+Ansatz 2: Dynamische Qualitätskontrolle: ModPep_QC \
+Ansatz 3: Kombination mit de-Novo-Tool: ModPep_DN \
+Ansatz 4: Sequence-Tags: ModPep_SQ
