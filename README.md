@@ -10,7 +10,7 @@ Um die einzelnen Implementierungen in OpenMS verwenden zu können, muss die jewe
 - **Ansatz 2: Abhängige Peptidsuche ∆RT:** `ModPep_RT`
 - **Ansatz 3: Dynamische Qualitätskontrolle:** `ModPep_QC`
 - **Ansatz 4: Kombination mit de-Novo-Tool:** `ModPep_DN`
-- **Ansatz 5: Sequence-Tags:** `ModPep_SQ`
+- **Ansatz 5: Sequence-Tags:** `ModPep_ST`
 
 ## Dependent Peptide Search
 Ergebnisse der MSFragger Open-Search und der abhängigen Peptidsuche.
